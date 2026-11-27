@@ -188,6 +188,9 @@ class TaskUseCases(
     return TaskDomainResult.Success(entity)
   }
 
+  suspend fun getTaskRecurrence(taskId: String): TaskRecurrenceEntity? =
+    taskRepository.getTaskRecurrence(taskId)
+
   suspend fun removeTaskRecurrence(taskId: String): Boolean =
     taskRepository.deleteTaskRecurrence(taskId) > 0
 

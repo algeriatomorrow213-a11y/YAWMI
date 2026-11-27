@@ -241,4 +241,50 @@
         <item quantity="one">%1$s min</item>
         <item quantity="other">%1$s mins</item>
     </plurals>
+
+    <!-- Unit 4A.2D Stage 2: Graphical Pickers & Editor Sections -->
+    <string name="action_confirm">Confirm</string>
+    <string name="task_time_picker_start_title">Select start time</string>
+    <string name="task_time_picker_end_title">Select end time</string>
+    <string name="task_time_picker_reminder_title">Select reminder time</string>
+    <string name="task_time_picker_switch_to_input">Switch to numeric input</string>
+    <string name="task_time_picker_switch_to_dial">Switch to clock dial</string>
+    <string name="task_schedule_start_date_label">Start date</string>
+    <string name="task_schedule_end_date_label">End date</string>
+    <string name="task_schedule_start_time_label">Start time</string>
+    <string name="task_schedule_end_time_label">End time</string>
+    <string name="task_schedule_duration_label">Duration</string>
+    <string name="task_schedule_not_set">Not set</string>
+    <string name="task_schedule_pick_time_hint">Tap to choose</string>
+    <string name="task_clear_date_desc">Clear start date</string>
+    <string name="task_clear_start_time_desc">Clear start time</string>
+    <string name="task_clear_end_time_desc">Clear end time</string>
+    <string name="task_recurrence_optional_title">Recurrence (optional)</string>
+    <string name="task_recurrence_none">Off</string>
+    <string name="task_recurrence_daily">Daily</string>
+    <string name="task_recurrence_weekly">Weekly</string>
+    <string name="task_recurrence_monthly">Monthly</string>
+    <string name="task_recurrence_yearly">Yearly</string>
+    <string name="task_recurrence_custom_days">Custom days</string>
+    <string name="task_recurrence_interval_label">Repeat every</string>
+    <string name="task_recurrence_interval_decrease">Decrease interval</string>
+    <string name="task_recurrence_interval_increase">Increase interval</string>
+    <string name="task_recurrence_end_date_optional">Recurrence end date (optional)</string>
+    <string name="task_recurrence_end_date_none">No end date</string>
+    <string name="task_recurrence_requires_date_hint">Choose a start date above before saving recurrence.</string>
+    <string name="task_reminders_optional_title">Reminders (optional)</string>
+    <string name="task_reminders_empty_summary">None</string>
+    <string name="task_reminders_count_summary">%1$s reminder(s)</string>
+    <string name="task_reminder_preset_at_time">At start</string>
+    <string name="task_reminder_preset_10m">10m before</string>
+    <string name="task_reminder_preset_30m">30m before</string>
+    <string name="task_reminder_preset_1h">1h before</string>
+    <string name="task_reminder_add_custom_time">Add custom time</string>
+    <string name="task_reminder_relative_hint">Relative presets require both a start date and start time.</string>
+    <string name="task_reminder_explicit_hint">Custom-time reminders require a start date.</string>
+    <string name="task_reminder_remove_desc">Remove reminder</string>
+    <string name="task_partial_save_recurrence">Task was saved, but recurrence was not saved: %1$s</string>
+    <string name="task_partial_save_reminders">Task was saved, but %1$s reminder(s) failed to save: %2$s</string>
+    <string name="task_section_expand_desc">Expand section</string>
+    <string name="task_section_collapse_desc">Collapse section</string>
 </resources>

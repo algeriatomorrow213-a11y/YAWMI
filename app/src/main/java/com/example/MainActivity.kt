@@ -71,6 +71,7 @@ fun YawmiRootApp(
         localClock = container.localClock,
         taskRepository = container.taskRepository,
         taskUseCases = container.taskUseCases,
+        taskReminderUseCases = container.taskReminderUseCases,
         categoryUseCases = container.categoryUseCases,
         onSelectThemeMode = { mode ->
           scope.launch { container.appearanceRepository.setThemeMode(mode) }

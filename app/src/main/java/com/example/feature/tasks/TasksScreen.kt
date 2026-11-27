@@ -80,6 +80,7 @@ import com.example.domain.task.TaskQueryFilter
 import com.example.domain.task.TaskScheduleFilter
 import com.example.domain.task.TaskSortOption
 import com.example.domain.task.TaskStatusFilter
+import com.example.domain.task.TaskReminderUseCases
 import com.example.domain.task.TaskUseCases
 import com.example.feature.tasks.components.CategoryManagerSheet
 import com.example.feature.tasks.components.CategoryTokens
@@ -101,6 +102,7 @@ fun TasksScreen(
   onShowSnackbar: (String) -> Unit = {},
   modifier: Modifier = Modifier,
   onOpenTaskDetail: ((String) -> Unit)? = null,
+  taskReminderUseCases: TaskReminderUseCases? = null,
 ) {
   val viewModel: TasksViewModel =
     viewModel(
@@ -160,6 +162,8 @@ fun TasksScreen(
         showEditor = false
         editingTask = null
       },
+      taskReminderUseCases = taskReminderUseCases,
+      onPartialSaveWarning = onShowSnackbar,
     )
   }
 

@@ -72,6 +72,7 @@ import com.example.data.local.entity.TaskStatus
 import com.example.domain.category.CategoryUseCases
 import com.example.domain.repository.TaskRepository
 import com.example.domain.task.TaskUseCases
+import com.example.domain.task.TaskReminderUseCases
 import com.example.domain.task.TodayDashboardMetrics
 import com.example.domain.task.TodayTaskItem
 import com.example.feature.tasks.components.CategoryManagerSheet
@@ -95,6 +96,7 @@ fun TodayScreen(
   onNavigateToTasks: () -> Unit,
   onShowSnackbar: (String) -> Unit = {},
   modifier: Modifier = Modifier,
+  taskReminderUseCases: TaskReminderUseCases? = null,
 ) {
   val viewModel: TodayViewModel =
     viewModel(
@@ -141,6 +143,8 @@ fun TodayScreen(
         onShowSnackbar(context.getString(R.string.today_msg_task_created))
       },
       onDismiss = { showEditor = false },
+      taskReminderUseCases = taskReminderUseCases,
+      onPartialSaveWarning = onShowSnackbar,
     )
   }
 

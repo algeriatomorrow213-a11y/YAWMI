@@ -232,6 +232,9 @@ class TaskReminderUseCases(
     return TaskReminderResult.Success(updated)
   }
 
+  suspend fun getTaskReminders(taskId: String): List<TaskReminderEntity> =
+    reminderSyncRepository.getTaskReminders(taskId)
+
   suspend fun deleteReminder(reminderId: String): Boolean =
     reminderSyncRepository.deleteTaskReminder(reminderId, localClock.currentEpochMs())
 }

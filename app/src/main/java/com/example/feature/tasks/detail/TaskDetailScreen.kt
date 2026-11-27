@@ -90,6 +90,7 @@ import com.example.data.local.entity.TaskPriority
 import com.example.data.local.entity.TaskStatus
 import com.example.domain.category.CategoryUseCases
 import com.example.domain.repository.TaskRepository
+import com.example.domain.task.TaskReminderUseCases
 import com.example.domain.task.TaskUseCases
 import com.example.feature.tasks.components.CategoryManagerSheet
 import com.example.feature.tasks.components.CategoryTokens
@@ -116,6 +117,7 @@ fun TaskDetailScreen(
   onNavigateBack: () -> Unit,
   onShowSnackbar: ((String) -> Unit)? = null,
   modifier: Modifier = Modifier,
+  taskReminderUseCases: TaskReminderUseCases? = null,
 ) {
   val viewModel: TaskDetailViewModel =
     viewModel(
@@ -190,6 +192,8 @@ fun TaskDetailScreen(
         emitFeedback(context.getString(R.string.task_detail_msg_updated))
       },
       onDismiss = { showEditor = false },
+      taskReminderUseCases = taskReminderUseCases,
+      onPartialSaveWarning = emitFeedback,
     )
   }
 

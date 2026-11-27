@@ -55,6 +55,7 @@ import com.example.core.preferences.AppThemeMode
 import com.example.core.time.LocalClock
 import com.example.domain.category.CategoryUseCases
 import com.example.domain.repository.TaskRepository
+import com.example.domain.task.TaskReminderUseCases
 import com.example.domain.task.TaskUseCases
 import com.example.feature.calendar.CalendarScreen
 import com.example.feature.dashboard.TodayScreen
@@ -83,6 +84,7 @@ fun YawmiShell(
   onSelectThemeMode: (AppThemeMode) -> Unit,
   onSelectLanguage: (AppLanguage) -> Unit,
   modifier: Modifier = Modifier,
+  taskReminderUseCases: TaskReminderUseCases? = null,
   pendingOpenTaskId: String? = null,
   onConsumeOpenTaskId: () -> Unit = {},
 ) {
@@ -236,6 +238,7 @@ fun YawmiShell(
               language = appearanceState.language,
               taskRepository = taskRepository,
               taskUseCases = taskUseCases,
+              taskReminderUseCases = taskReminderUseCases,
               categoryUseCases = categoryUseCases,
               localClock = localClock,
               onOpenTaskDetail = { taskId -> navController.navigate(TaskDetailRoute(taskId)) },
@@ -252,6 +255,7 @@ fun YawmiShell(
             TasksScreen(
               taskRepository = taskRepository,
               taskUseCases = taskUseCases,
+              taskReminderUseCases = taskReminderUseCases,
               categoryUseCases = categoryUseCases,
               localClock = localClock,
               onShowSnackbar = { msg ->
@@ -271,6 +275,7 @@ fun YawmiShell(
               taskId = route.taskId,
               taskRepository = taskRepository,
               taskUseCases = taskUseCases,
+              taskReminderUseCases = taskReminderUseCases,
               categoryUseCases = categoryUseCases,
               localClock = localClock,
               onNavigateBack = { navController.popBackStack() },
